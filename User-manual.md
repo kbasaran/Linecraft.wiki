@@ -34,34 +34,47 @@ python main.py
 Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to find the data in the clipboard.
 - dB-lab data will be automatically recognized
 - Tab or comma separated tables will be automatically parsed
--- The dimension with 'size=2' will be assumed to have a frequency and amplitude pair
---- If both dimensions are 'size=2', columns will be assumed to have frequency and amplitude pair
--- The number of tabs in the data will be counted. If more than one, delimiter will be assumed as tab. Otherwise comma will be sought.
--- Decimal separator must always be a dot.
+  - The dimension with 'size=2' will be assumed to have a frequency and amplitude pair
+    - If both dimensions are 'size=2', columns will be assumed to have frequency and amplitude pair
+  - The number of tabs in the data will be counted. If more than one, delimiter will be assumed as tab. Otherwise comma will be sought.
+  - Decimal separator must be a dot.
 
 ## Import multiple curves from a CSV file
 When 'Import table' button is clicked the application will show a dialog for import settings. The user is expected to provide the correct settings to define the import data.
 ![](/images/sc_table_import.png)
 ### Layout type
 Choose how your table is laid out.
-- If each column is a different frequency, choose 'headers are frequencies'.
+- If column labels (i.e. headers) list the frequencies, choose 'headers are frequencies'.
 
-| 100 | 200 | 400 | 800 | 1600 | 3200 |
-| --- | --- |
-| 80 | 85 | 84 | 84 | 86 | 85 |
+| - | p1 | p2 | p3 | p4 | p5 | p6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| frequency | 100 | 200 | 400 | 800 | 1600 | 3200 |
+| amplitude | 80 | 85 | 84 | 84 | 86 | 85 |
 
-- If there are two columns only for frequency and amplitude, and the rows are for each different frequency, choose 'headers are names'.
+- If row labels (i.e. indexes) list the frequencies, choose 'headers are names'.
 
-| frequency | amplitude |
-| --- | --- |
-| 100 | 80 |
-| 200 | 85 |
-| 400 | 84 |
-| 800 | 84 |
-| 1600 | 86 |
+| name | frequency | amplitude |
+| --- | --- | --- |
+| p1 | 100 | 80 |
+| p2 | 200 | 85 |
+| p3 | 400 | 84 |
+| p4 | 800 | 84 |
+| p5 | 1600 | 86 |
 
-> Header is another name for columns of a table. Index is another name for the rows.
 
+### Line number of indexes
+If the data has additional lines before the line with headers, use this value to define the line number with the headers. E.g. in below example, the line number of headers need to be set to '2', where the header names are.
+
+| A title row in the import | | |
+| mm | | |
+| name | frequency | amplitude |
+| --- | --- | --- |
+| p1 | 100 | 80 |
+| p2 | 200 | 85 |
+| p3 | 400 | 84 |
+| p4 | 800 | 84 |
+| p5 | 1600 | 86 |
+| p6 | 3200 | 85 |
 
 ## Under the hood
 It employs:
