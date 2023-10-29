@@ -29,7 +29,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-# Operation
+# Usage
 ## Import single curve from clipboard
 Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to find the data in the clipboard.
 - dB-lab data will be automatically recognized
