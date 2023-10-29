@@ -46,6 +46,12 @@ When 'Import table' button is clicked the application will show a dialog for imp
 Choose how your table is laid out.
 - If each column is a different frequency, choose 'headers are frequencies'.
 
+| 100 | 200 | 400 | 800 | 1600 | 3200 |
+| --- | --- |
+| 80 | 85 | 84 | 84 | 86 | 85 |
+
+- If there are two columns only for frequency and amplitude, and the rows are for each different frequency, choose 'headers are names'.
+
 | frequency | amplitude |
 | --- | --- |
 | 100 | 80 |
@@ -53,8 +59,6 @@ Choose how your table is laid out.
 | 400 | 84 |
 | 800 | 84 |
 | 1600 | 86 |
-
-- If there are two columns only for frequency and amplitude, and the rows are for each different frequency, choose 'headers are names'.
 
 > Header is another name for columns of a table. Index is another name for the rows.
 
