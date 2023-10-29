@@ -65,10 +65,10 @@ Choose how your table is laid out.
 ### Line number of indexes
 If the data has additional lines before the line with headers, use this value to define the line number with the headers. E.g. in below example, the line number of headers need to be set to '2', where the header names are.
 
-| A title row in the import | | |
-| mm | | |
-| name | frequency | amplitude |
+| A row with useless data | | |
 | --- | --- | --- |
+| Another row with useless data | | |
+| name | frequency | amplitude |
 | p1 | 100 | 80 |
 | p2 | 200 | 85 |
 | p3 | 400 | 84 |
