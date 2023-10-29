@@ -44,37 +44,50 @@ When 'Import table' button is clicked the application will show a dialog for imp
 ![](/images/sc_table_import.png)
 ### Layout type
 Choose how your table is laid out.
-- If column labels (i.e. headers) list the frequencies, choose 'headers are frequencies'.
 
-| - | p1 | p2 | p3 | p4 | p5 | p6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| frequency | 100 | 200 | 400 | 800 | 1600 | 3200 |
-| amplitude | 80 | 85 | 84 | 84 | 86 | 85 |
+- If column labels (i.e. headers) list the frequencies, choose 'headers are frequencies'. Row indexes (A1, A2 etc.) will be used as names of the curves.
 
-- If row labels (i.e. indexes) list the frequencies, choose 'headers are names'.
+| name | 100 | 200 | 400 | 800 | 1600 |
+| --- | --- | --- | --- | --- | --- |
+| A1 | 80 | 85 | 84 | 84 | 86 |
+| A2 | 82 | 85 | 82 | 84 | 86 |
+| A3 | 83 | 85 | 83 | 85 | 86 |
+| A4 | 82 | 85 | 82 | 84 | 85 |
 
-| name | frequency | amplitude |
-| --- | --- | --- |
-| p1 | 100 | 80 |
-| p2 | 200 | 85 |
-| p3 | 400 | 84 |
-| p4 | 800 | 84 |
-| p5 | 1600 | 86 |
+
+- If row labels (i.e. indexes) list the frequencies, choose 'headers are names'. Headers (A1, A2 etc.) will be used as names of the curves.
+
+| frequency | A1 | A2 | A3 | A4 |
+| --- | --- | --- | --- | --- |
+| 100 | 80 | 82 | 83 | 82 |
+| 200 | 85 | 85 | 85 | 85 |
+| 400 | 84 | 82 | 83 | 82 |
+| 800 | 84 | 84 | 85 | 84 |
+| 1600 | 86 | 86 | 86 | 85 |
 
 
 ### Line number of indexes
 If the data has additional lines before the line with headers, use this value to define the line number with the headers. E.g. in below example, the line number of headers need to be set to '2', where the header names are.
 
-| A row with useless data | | |
-| --- | --- | --- |
-| Another row with useless data | | |
-| name | frequency | amplitude |
-| p1 | 100 | 80 |
-| p2 | 200 | 85 |
-| p3 | 400 | 84 |
-| p4 | 800 | 84 |
-| p5 | 1600 | 86 |
-| p6 | 3200 | 85 |
+| A row with irrelevant data | | | |
+| --- | --- | --- | --- | --- |
+| frequency | A1 | A2 | A3 | A4 |
+| 100 | 80 | 82 | 83 | 82 |
+| 200 | 85 | 85 | 85 | 85 |
+| 400 | 84 | 82 | 83 | 82 |
+| 800 | 84 | 84 | 85 | 84 |
+| 1600 | 86 | 86 | 86 | 85 |
+
+### Column number of indexes
+If the data has additional columns before the column with indexes, use this value to define the column number with the indexes. E.g. in below example, the column number of indexes need to be set to '2', so as to skip the first empty column.
+
+| | frequency | A1 | A2 | A3 | A4 |
+| --- | --- | --- | --- | --- | --- |
+| | 100 | 80 | 82 | 83 | 82 |
+| | 200 | 85 | 85 | 85 | 85 |
+| | 400 | 84 | 82 | 83 | 82 |
+| | 800 | 84 | 84 | 85 | 84 |
+| | 1600 | 86 | 86 | 86 | 85 |
 
 ## Under the hood
 It employs:
