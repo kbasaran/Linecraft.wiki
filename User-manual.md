@@ -2,15 +2,15 @@
 Linecraft is a tool for visualization and statistical analysis of frequency response curves.
 
 ## Features
-- Import curves from CSV files or directly from clipboard
-- Interpolation of curves into new frequency points
+- Import curves from CSV files or clipboard
+- Interpolation of curves into another array of frequencies 
 - Calculation of mean and median response from a group of curves
 - Calculation of interquartile range and detection of outliers in a group
 - Sorting of curves based on their correlation to a reference curve (i.e. best fit to reference)
 - Display of deviations from a reference curve (i.e. set a certain curve as y<sub>ref</sub>)
 
 ## Performance
-Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and act slower. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing which normally takes most of the processing time.
+Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and act slower. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing and reduce processing time.
 
 ## Scope
 Linecraft accepts only real and positive numbers for frequency (horizontal) axis. Values must be unique and sorted.
@@ -40,6 +40,23 @@ Use the 'Import curve' button to import a single curve from the clipboard. The a
 -- Decimal separator must always be a dot.
 
 ## Import multiple curves from a CSV file
+When 'Import table' button is clicked the application will show a dialog for import settings. The user is expected to provide the correct settings to define the import data.
+![](/images/sc_table_import.png)
+### Layout type
+Choose how your table is laid out.
+- If each column is a different frequency, choose 'headers are frequencies'.
+
+| frequency | amplitude |
+| --- | --- |
+| 100 | 80 |
+| 200 | 85 |
+| 400 | 84 |
+| 800 | 84 |
+| 1600 | 86 |
+
+- If there are two columns only for frequency and amplitude, and the rows are for each different frequency, choose 'headers are names'.
+
+> Header is another name for columns of a table. Index is another name for the rows.
 
 
 ## Under the hood
