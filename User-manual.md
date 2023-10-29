@@ -54,6 +54,7 @@ Choose how your table is laid out.
 | A3 | 83 | 85 | 83 | 85 | 86 |
 | A4 | 82 | 85 | 82 | 84 | 85 |
 
+> If there is no column with names, select 0. Application will generate a unique name for each curve.
 
 - If row labels (i.e. indexes) list the frequencies, choose 'headers are names'. Headers (A1, A2 etc.) will be used as names of the curves.
 
@@ -65,12 +66,14 @@ Choose how your table is laid out.
 | 800 | 84 | 84 | 85 | 84 |
 | 1600 | 86 | 86 | 86 | 85 |
 
+> If there is no row with names, select 0. Application will generate a unique name for each curve.
 
-### Line number of indexes
-If the data has additional lines before the line with headers, use this value to define the line number with the headers. E.g. in below example, the line number of headers need to be set to '2', where the header names are.
+### Line number of headers
+If the data has additional lines before the line with headers, use this value to define the line number which contain the headers. E.g. in below example the line number of headers need to be set to 3 since the table starts with 2 rows of irrelevant data.
 
-| A row with irrelevant data | | | |
+| A row with irrelevant data | | | | |
 | --- | --- | --- | --- | --- |
+| Another row with irrelevant data | | | | |
 | frequency | A1 | A2 | A3 | A4 |
 | 100 | 80 | 82 | 83 | 82 |
 | 200 | 85 | 85 | 85 | 85 |
@@ -79,7 +82,7 @@ If the data has additional lines before the line with headers, use this value to
 | 1600 | 86 | 86 | 86 | 85 |
 
 ### Column number of indexes
-If the data has additional columns before the column with indexes, use this value to define the column number with the indexes. E.g. in below example, the column number of indexes need to be set to '2', so as to skip the first empty column.
+If the data has additional columns before the column with indexes, use this value to define the column number with the indexes. E.g. in below example the column number of indexes need to be set to 2, so as to skip the first empty column.
 
 | | frequency | A1 | A2 | A3 | A4 |
 | --- | --- | --- | --- | --- | --- |
@@ -88,6 +91,11 @@ If the data has additional columns before the column with indexes, use this valu
 | | 400 | 84 | 82 | 83 | 82 |
 | | 800 | 84 | 84 | 85 | 84 |
 | | 1600 | 86 | 86 | 86 | 85 |
+
+### Delimiter
+Choose the delimiter that separates the data of each column in the comma separated file. Please note Excel clipboard exports will use tab as delimiter while a CSV file usually employs a comma. For more information check [here](https://en.wikipedia.org/wiki/Comma-separated_values).
+### Decimal separator
+Use the character that is used as decimal separator. Usually a dot in international scientific environments.
 
 ## Under the hood
 It employs:
