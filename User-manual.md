@@ -1,8 +1,8 @@
 # Introduction
-Linecraft is a tool for visualization and statistical analysis of frequency response curves. It can import frequency response curves from .csv files, spreadsheets and dB-lab. It allows plotting of the curves using Matplotlib library. 
+Linecraft is a tool for visualization and statistical analysis of frequency response curves.
 
 ## Features
-- Curve imports from clipboard or csv files
+- Import curves from CSV files or directly from clipboard
 - Interpolation of curves into new frequency points
 - Calculation of mean and median response from a group of curves
 - Calculation of interquartile range and detection of outliers in a group
@@ -15,18 +15,31 @@ Linecraft is tailored to stay responsive while working with relatively large num
 ## Scope
 Linecraft accepts only real and positive numbers for frequency (horizontal) axis. Values must be unique and sorted.
 
-The amplitude axis (vertical) is linear. This means:
-- The average of 88dB and 90dB will be calculated as 89dB.
+The amplitude axis (vertical) is linear. This means e.g. the average of 88dB and 90dB will be calculated as 89dB.
 
-## Features
-See the README file in the repository for a list of features.
+# Installation
+## Using Windows 64-bit Installer
+1. Download the latest .msi installer from [releases](https://github.com/kbasaran/Linecraft/releases/latest)
+2. Run installer and follow instructions
 
-## Installation
-See the README file in the repository for installation instructions.
+## Within an existing Python environment (Windows/Linux)
+> Only tested with Python 3.11.5
+```
+pip install -r requirements.txt
+python main.py
+```
 
 # Operation
 ## Import single curve from clipboard
-Import curve button
+Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to find the data in the clipboard.
+- dB-lab data will be automatically recognized
+- Tab or comma separated tables will be automatically parsed
+-- The dimension with 'size=2' will be assumed to have a frequency and amplitude pair
+--- If both dimensions are 'size=2', columns will be assumed to have frequency and amplitude pair
+-- The number of tabs in the data will be counted. If more than one, delimiter will be assumed as tab. Otherwise comma will be sought.
+-- Decimal separator must always be a dot.
+
+## Import multiple curves from a CSV file
 
 
 ## Under the hood
