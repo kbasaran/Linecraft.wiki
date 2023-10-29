@@ -1,5 +1,16 @@
 # Introduction
-Linecraft is a tool for visualization and statistical analysis of frequency response curves. It is tailored to provide a responsive interface even working with relatively large number of curves.
+Linecraft is a tool for visualization and statistical analysis of frequency response curves. It can import frequency response curves from .csv files, spreadsheets and dB-lab. It allows plotting of the curves using Matplotlib library. 
+
+## Features
+- Curve imports from clipboard or csv files
+- Interpolation of curves into new frequency points
+- Calculation of mean and median response from a group of curves
+- Calculation of interquartile range and detection of outliers in a group
+- Sorting of curves based on their correlation to a reference curve (i.e. best fit to reference)
+- Display of deviations from a reference curve (i.e. set a certain curve as y<sub>ref</sub>)
+
+## Performance
+Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and act more slowly. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast', since most of the processing time is used for the graphing.
 
 ## Scope
 Linecraft accepts only real and positive numbers for frequency (x) axis. Values must be unique and sorted.
