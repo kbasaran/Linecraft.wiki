@@ -38,20 +38,20 @@ Use the 'Import curve' button to import a single curve from the clipboard. The a
     - If both dimensions are 'size=2', columns will be assumed to have frequency-amplitude pair
     - e.g.:
 
-| 1000 | 2000 |
+| 1000 | 80.4 |
 | --- | --- |
-| 80 | 85 |
-  - The total number of tabs in the data will be counted. If it is more than one, delimiter character will be assumed as tab. Otherwise comma will be used. (Excel uses tabs as default delimiter)
+| 2000 | 85.6 |
+  - The total number of tabs in the data will be counted. If it is more than one, delimiter character will be assumed as tab. Otherwise comma will be used. (Excel uses tab as default delimiter)
   - Decimal separator must be a dot.
 
 ## Import multiple curves
-When 'Import table' button is clicked the application will show a dialog for import settings. The user is expected to provide the correct settings to define the import data. Afterwards, choose if you need to get the data from a CSV file or the clipboard.
+When 'Import table' button is clicked the application will show a dialog. The user needs to define the correct import settings and afterwards choose if the data is to be gathered from a CSV file or the clipboard.
 
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_table_import.png)
 ### Layout type
 Choose how your table is laid out.
 
-- If column labels (i.e. headers) list the frequencies, choose 'headers are frequencies'. Row indexes (A1, A2 etc.) will be used as names of the curves.
+- If column labels (i.e. headers) list the frequencies, choose 'headers are frequencies'. Row indexes (A1, A2 below) will be used as names of the curves.
 
 | name | 100 | 200 | 400 | 800 | 1600 |
 | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Choose how your table is laid out.
 
 > If there is no column with names, select 0. Application will generate a unique name for each curve.
 
-- If row labels (i.e. indexes) list the frequencies, choose 'headers are names'. Headers (A1, A2 etc.) will be used as names of the curves.
+- If row labels (i.e. indexes) list the frequencies, choose 'headers are names'. Headers (A1, A2 below) will be used as names of the curves.
 
 | frequency | A1 | A2 | A3 | A4 |
 | --- | --- | --- | --- | --- |
@@ -75,11 +75,11 @@ Choose how your table is laid out.
 > If there is no row with names, select 0. Application will generate a unique name for each curve.
 
 ### Line number of headers
-Use this value to define the line number which contains the headers. E.g. in below example the line number of headers need to be set to 3 since the table starts with 2 rows of irrelevant data.
+Use this value to define the line number which contains the headers. E.g. in below example the line number of headers need to be set to 3 since the table starts with 2 rows of unused data.
 
-| A row with irrelevant data | | | | |
+| A row with unused data | | | | |
 | --- | --- | --- | --- | --- |
-| Another row with irrelevant data | | | | |
+| Another row with unused data | | | | |
 | frequency | A1 | A2 | A3 | A4 |
 | 100 | 80 | 82 | 83 | 82 |
 | 200 | 85 | 85 | 85 | 85 |
@@ -102,11 +102,3 @@ Use this value to define the column number with the indexes. E.g. in below examp
 Choose the delimiter that separates the data of each column in the comma separated file. Please note Excel clipboard exports will use tab as delimiter while a CSV file usually employs a comma. For more information check [here](https://en.wikipedia.org/wiki/Comma-separated_values).
 ### Decimal separator
 Select the character that is used as decimal separator. Most commonly a dot is used.
-
-## Under the hood
-It employs:
-- Matplotlib for plots
-- Qt for Python for user interface
-- scipy for all the math
-- pandas for tabular operations
-- sounddevice for the beeps
