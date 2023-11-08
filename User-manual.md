@@ -123,7 +123,7 @@ Reset the curve colors to a default sequence. The curve's position in the list d
 Subtracts all curves on graph by the selected curve. This makes the selected curve into the 'y=0' line and all other curves are shown with their relative value to the selected curve.
 
 # Processing
-> Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per each common frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a defined octave spaced range. You can also use the 'interpolate on import' function in settings to interpolate all imported curves during their import.
+> Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per each common frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a new array of octave spaced frequency points. You can also use the 'interpolate on import' function in settings to interpolate curves automatically during import.
 ## Statistics - Mean/Median
 Firstly, a list of frequencies that are common to all the selected curves is generated. Then the mean/median is calculated for each of these frequencies. The result array is added to the list as a new curve.
 ## Smoothing
