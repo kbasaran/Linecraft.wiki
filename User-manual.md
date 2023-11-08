@@ -102,3 +102,7 @@ Use this value to define the column number with the indexes. E.g. in below examp
 Choose the delimiter that separates the data of each column in the comma separated file. Please note Excel clipboard exports will use tab as delimiter while a CSV file usually employs a comma. For more information check [here](https://en.wikipedia.org/wiki/Comma-separated_values).
 ### Decimal separator
 Select the character that is used as decimal separator. Most commonly a dot is used.
+
+## Auto Import
+When this function is enabled, the application will attempt a single curve import each time there is new information on the clipboard.
+
