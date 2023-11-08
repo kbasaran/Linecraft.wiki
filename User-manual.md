@@ -125,7 +125,7 @@ Subtracts all curves on graph by the selected curve. This makes the selected cur
 # Processing
 > Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per each common frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a new array of octave spaced frequency points. You can also use the 'interpolate on import' function in settings to interpolate curves automatically during import.
 ## Statistics - Mean/Median
-Firstly, a list of frequencies that are common to all the selected curves is generated. Then the mean/median is calculated for each of these frequencies. The result array is added to the list as a new curve.
+The mean/median is calculated for each of the frequencies common to the selected curves. The result is made into a new curve and this new curve is added to the list.
 ## Smoothing
 Smooth selected curves
 ### Type
@@ -135,3 +135,4 @@ Use Butterworth to do accurate smoothing using Butterworth filters.
 
 Rectangular smoothing will maintain the frequency points while the other two methods will return the data at newly generated octave spaced values. Adjust the resolution to set the amount of points per octave.
 ### Outliers
+Firstly, a list of frequencies that are common to all the selected curves is generated. Then the mean/median is calculated for each of these frequencies. The result array is added to the list as a new curve.
