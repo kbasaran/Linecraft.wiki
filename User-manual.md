@@ -10,7 +10,7 @@ Linecraft is a tool for visualization and statistical analysis of frequency resp
 - Display of deviations from a reference curve (i.e. set a certain curve as y<sub>ref</sub>)
 
 ## Performance
-Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and act slower. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing and reduce processing time.
+Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and may feel unresponsive. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing which costs most of the processing time.
 
 ## Scope
 Linecraft accepts only real and positive numbers for frequency (horizontal) axis. Values must be unique and sorted.
@@ -31,12 +31,12 @@ python main.py
 
 # Usage
 ## Import single curve from clipboard
-Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to find the data in the clipboard.
-- dB-lab data will be automatically recognized
+Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to check the data on the clipboard and attempt an import.
+- dB-lab exports will automatically be recognized
 - Tab or comma separated tables will be automatically parsed
-  - The dimension with 'size=2' will be assumed to have a frequency and amplitude pair
-    - If both dimensions are 'size=2', columns will be assumed to have frequency and amplitude pair
-  - The number of tabs in the data will be counted. If more than one, delimiter will be assumed as tab. Otherwise comma will be sought.
+  - The dimension with 'size=2' will be assumed to have the frequency-amplitude pair
+    - If both dimensions are 'size=2', columns will be assumed to have frequency-amplitude pair
+  - The total number of tabs in the data will be counted. If it is more than one, delimiter character will be assumed as tab. Otherwise comma will be used. (Excel uses tabs as default delimiter)
   - Decimal separator must be a dot.
 
 ## Import multiple curves
