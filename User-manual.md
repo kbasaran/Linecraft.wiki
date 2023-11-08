@@ -29,7 +29,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-# Usage
+# Importing curves
 ## Import single curve from clipboard
 Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to check the data on the clipboard and attempt an import.
 - dB-lab exports will automatically be recognized
@@ -106,3 +106,24 @@ Select the character that is used as decimal separator. Most commonly a dot is u
 ## Auto Import
 When this function is enabled, the application will attempt a single curve import each time there is new information on the clipboard.
 
+# Displaying curves
+Each imported curve will appear in the graph and the item list below. The curve name will be an auto generated index number followed by a description.
+[](sc_curve_names.png)
+To make operations on a curve, you first need to select it from the list.
+
+## Hide/show
+Use this to put curves in background in the graph. They will still be accessible and their data intact.
+## Reset indexes
+Use this to reset the index numbers shown before the names of the curves. Numbers will be sorted from zero upwards based on current position in list.
+## Rename
+Use this to change name of a curve. If multiple curves are selected, this function will add a user defined suffix to all the selected curves.
+## Reset colors
+Reset the curve colors to a default sequence. The curve's position in the list defines its color.
+## Set reference
+Subtracts all curves on graph by the selected curve. This makes the selected curve into the 'y=0' line and all other curves are shown with their relative value to the selected curve.
+
+# Processing
+> Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per each common frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a defined octave spaced range. You can also use the 'interpolate on import' function in settings to interpolate all imported curves during their import.
+## Statistics - Mean/Median
+Firstly, a list of frequencies that are common to all the selected curves is generated. Then the mean/median is calculated for each of these frequencies. The result array is added to the list as a new curve.
+##
