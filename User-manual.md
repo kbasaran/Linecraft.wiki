@@ -37,10 +37,10 @@ Use the 'Import curve' button to import a single curve from the clipboard. The a
   - The dimension with 'size=2' will be assumed to have the frequency-amplitude pair
     - If both dimensions are 'size=2', columns will be assumed to have frequency-amplitude pair
     - e.g.:
+
 | 1000 | 2000 |
 | --- | --- |
 | 80 | 85 |
-
   - The total number of tabs in the data will be counted. If it is more than one, delimiter character will be assumed as tab. Otherwise comma will be used. (Excel uses tabs as default delimiter)
   - Decimal separator must be a dot.
 
