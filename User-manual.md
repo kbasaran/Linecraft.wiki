@@ -141,6 +141,9 @@ Smooth selected curves
 
 ### Outliers
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_outliers_dialog.png)
+
 This feature aims to filter out curves that contain data points outside of the defined number of inter-quartile range (IQR). This way it cleans the dataset from outliers.
 
-Firstly, the median and the IQR is calculated for each frequency common to the selected curves. Using the user setting for the fence, 
+Firstly, the median and the IQR is calculated for each frequency common to the selected curves. Fences will be set above and below the median curve. The fences will be used as limits to detect outliers. The distance from the median to the fences is defined by the outlier fence value given by user.
+
+For more information about the method [visit here](https://en.wikipedia.org/wiki/Interquartile_range#Outliers).
