@@ -111,11 +111,11 @@ Select the character that is used as decimal separator. Most commonly a dot is u
 When this function is enabled, the application will attempt a single curve import each time there is new information on the clipboard.
 
 # Displaying curves
-Each imported curve will appear in the graph and the item list below. The curve name will be an auto generated index number followed by a description.
-
-![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_curve_names.png)
+Each imported curve will appear in the graph and the selection list below. The curve name will be an auto generated index number followed by a description.
 
 To make operations on a curve, you first need to select it from the list.
+
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_curve_names.png)
 
 ## Hide/show
 Use this to put curves in the background. They will still be accessible and their data intact.
@@ -133,7 +133,10 @@ Subtracts all curves on graph by the selected curve. This makes the selected cur
 ## Statistics - Mean/Median
 The mean/median is calculated for each frequency point common in the selected curves. The result is made into a new curve and this new curve is added to the list.
 ## Smoothing
-Smooth selected curves
+Smooths the selected curves.
+
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_smoothing.png)
+
 ### Type
 | Type | Speed | Accuracy | Requires high resolution input data | Interpolates to new points |
 | --- | --- | --- | --- | --- |
