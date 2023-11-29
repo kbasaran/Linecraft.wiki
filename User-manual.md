@@ -141,7 +141,7 @@ Smooths the selected curves.
 
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_smoothing.png)
 
-### Type
+### Type of smoothing
 | Type | Speed | Accuracy | Requires high resolution input data | Interpolates to new points |
 | --- | --- | --- | --- | --- |
 | Rectangular | High | Medium | Yes | No |
@@ -150,7 +150,7 @@ Smooths the selected curves.
 
 > Gaussian smoothing uses a Gaussian curve whose sigma is equal to half the selected smoothing bandwidth. It is not common practice for smoothing of octavely spaced data. Added here for convenience.
 
-### Outliers
+### Outlier detection
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_outliers_dialog.png)
 
 This feature is used to detect curves that are considered outliers. It will check if the curves have data points outside of the fence values defined using the inter-quartile range (IQR) method. The fence is created symmetrically above and below the median curve. The distance of the fence to the median is defined by the fence value given by user.
