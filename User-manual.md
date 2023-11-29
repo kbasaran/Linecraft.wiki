@@ -129,9 +129,13 @@ Reset the curve colors to the default Matplotlib sequence. The curve's position 
 Subtracts all curves on graph by the selected curve. This makes the selected curve into the 'y=0' line and all other curves are shown with their relative value to this curve.
 
 # Processing
-> Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per common frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a new array of frequency points. You can also use the 'interpolate on import' function in settings to interpolate curves automatically during import.
+Most of the processing functions rely on having common frequency points between different curves. This way, statistical operations can be done per frequency point. If your curves do not have common frequency points, consider using the 'interpolate' method to interpolate your curves to a new array of frequency points. You can also use the 'interpolate on import' function in settings to interpolate curves automatically during import.
+
 ## Statistics - Mean/Median
 The mean/median is calculated for each frequency point common in the selected curves. The result is made into a new curve and this new curve is added to the list.
+
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_stats_example.png)
+
 ## Smoothing
 Smooths the selected curves.
 
