@@ -160,3 +160,16 @@ The control is done per frequency point. If a single value in the curve is outsi
 For more information about the method [visit here](https://en.wikipedia.org/wiki/Interquartile_range#Outliers).
 
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_outlier_example.png)
+
+### Interpolation
+Interpolates the selected curve(s) to a new array of frequencies that is octavely spaced.
+
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_interpolation_example.png)
+
+Points per octave is defined by the user input.
+
+### Best fit to current
+Creates a table that shows the curves that are most similar to the selected curve.
+
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_best_fit_example.png)
+
