@@ -140,4 +140,7 @@ Smooth selected curves
 > Gaussian smoothing uses a Gaussian curve whose sigma is equal to half the selected smoothing bandwidth. It is not common practice for smoothing of octavely spaced data. Added here for convenience.
 
 ### Outliers
-Firstly, a mean/median is calculated for each of the frequencies common to the selected curves. The result array is added to the list as a new curve.
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_outliers_dialog.png)
+This feature aims to filter out curves that contain data points outside of the defined number of inter-quartile range (IQR). This way it cleans the dataset from outliers.
+
+Firstly, the median and the IQR is calculated for each frequency common to the selected curves. Using the user setting for the fence, 
