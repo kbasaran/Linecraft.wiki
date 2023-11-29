@@ -167,9 +167,11 @@ Interpolates the selected curve(s) to a new array of frequencies that is octavel
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_interpolation_example.png)
 
 ### Best fit to current
-Creates a table that shows the curves that are most similar to the selected curve. The error is calculated as the standard deviation of the residuals at each frequency. It is possible to define a certain frequency range and apply a weighing else than one for it. This range is referred to as "critical range" in the application but can also be set to a lower weighing.
+Creates a list of curves that are most similar to the selected curve. The error is calculated as the standard deviation of the residuals at each frequency. It is possible to define a certain frequency range and apply a weighing else than 1 for it. This range is referred to as "critical range" in the application but can also be set to a lower weighing.
 
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_best_fit_settings.png)
 
 ![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_best_fit_results_example.png)
 
+## Settings
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_settings.png) 
