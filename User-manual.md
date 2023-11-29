@@ -33,9 +33,9 @@ python main.py
 
 # Importing curves
 ## Import single curve from clipboard
-Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification to check the data on the clipboard and attempt an import.
-- dB-lab exports will automatically be recognized and the curve within will be imported
-- Tab or comma separated tables will be automatically parsed to extract a valid frequency response curve
+Use the 'Import curve' button to import a single curve from the clipboard. The application will do verification on the data at the clipboard and import it if it's valid.
+- dB-lab exports will automatically be recognized and the curve name and frequency array will be imported
+- Tab or comma separated tables will be automatically parsed to extract a frequency response curve
   - The dimension with 'size=2' will be assumed to split the frequency and amplitude arrays
     - If both dimensions are 'size=2', columns will be assumed to split the frequency and value arrays
     - e.g.:
