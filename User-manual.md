@@ -131,6 +131,12 @@ The mean/median is calculated for each frequency point common in the selected cu
 ## Smoothing
 Smooth selected curves
 ### Type
+| Type | Speed | Accuracy | Requires high resolution input data | Interpolates to new points |
+| --- | --- | --- | --- | --- |
+| Rectangular | High | Medium | Yes | No |
+| Gaussian | Low | Medium | No | Yes |
+| Butterworth | Very low | Very high | No | Yes |
+
 Use Rectangular to smoothen curves with high number of points quickly.
 Use Gaussian to do smoothing with a Gaussian curve that has its sigma equal to half the selected smoothing bandwidth. Offers fast smoothing but not the best method for acoustics.
 Use Butterworth to do accurate smoothing using Butterworth filters.
