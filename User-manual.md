@@ -1,5 +1,6 @@
 # Introduction
 Linecraft is a tool for visualization and statistical analysis of frequency response curves.
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_main.png)
 
 ## Features
 - Import curves from CSV files or clipboard
