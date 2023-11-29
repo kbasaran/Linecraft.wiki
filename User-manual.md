@@ -112,7 +112,7 @@ When this function is enabled, the application will attempt a single curve impor
 
 # Displaying curves
 Each imported curve will appear in the graph and the item list below. The curve name will be an auto generated index number followed by a description.
-[](sc_curve_names.png)
+![](https://github.com/kbasaran/Linecraft/blob/main/images/sc_curve_names.png)
 To make operations on a curve, you first need to select it from the list.
 
 ## Hide/show
