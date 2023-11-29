@@ -137,10 +137,7 @@ Smooth selected curves
 | Gaussian | Low | Medium | No | Yes |
 | Butterworth | Very low | Very high | No | Yes |
 
-Use Rectangular to smoothen curves with high number of points quickly.
-Use Gaussian to do smoothing with a Gaussian curve that has its sigma equal to half the selected smoothing bandwidth. Offers fast smoothing but not the best method for acoustics.
-Use Butterworth to do accurate smoothing using Butterworth filters.
+> Gaussian smoothing uses a Gaussian curve whose sigma is equal to half the selected smoothing bandwidth. It is not common practice for smoothing of octavely spaced data. Added here for convenience.
 
-Rectangular smoothing will maintain the frequency points while the other two methods will return the data at newly generated octave spaced values. Adjust the resolution to set the amount of points per octave.
 ### Outliers
-Firstly, a list of frequencies that are common to all the selected curves is generated. Then the mean/median is calculated for each of these frequencies. The result array is added to the list as a new curve.
+Firstly, a mean/median is calculated for each of the frequencies common to the selected curves. The result array is added to the list as a new curve.
