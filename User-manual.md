@@ -11,13 +11,13 @@ Linecraft is a tool for visualization and statistical analysis of frequency resp
 - Sorting of curves based on their correlation to a reference curve (i.e. best fit to reference)
 - Display of deviations from a reference curve (i.e. set a certain curve as y<sub>ref</sub>)
 
-## Performance
-Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and may feel unresponsive. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing which accounts for most of the processing time.
-
 ## Scope
 Linecraft accepts only real and positive numbers for frequency (horizontal) axis. Values must be unique and sorted.
 
 The amplitude axis (vertical) is linear. This means e.g. the average of 88dB and 90dB will be calculated as 89dB.
+
+## Performance
+Linecraft is tailored to stay responsive while working with relatively large number of curves (e.g. ~2000 curves with 200 points each). As the amount of data goes up, it will require more memory and may feel unresponsive. To improve the performance, consider making your application window smaller and choosing a more basic Matplotlib style such as 'fast'. This will reduce the workload on graphing which accounts for most of the processing time.
 
 # Installation
 ## Using Windows 64-bit Installer
